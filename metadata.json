@@ -1,0 +1,6 @@
+{
+  "name": "Chef Godwin Foods & Kitchen Uganda",
+  "description": "Official business portal, culinary school, food supply catalog, catering, and interactive showcase for Chef Godwin Foods and Kitchen Uganda in Kampala.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

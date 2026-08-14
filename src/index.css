@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    background-color: #F7F3EE;
+    color: #1A1A1A;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+  }
+
+  h1, h2, h3, .font-serif, .editorial-heading {
+    font-family: 'Playfair Display', 'Cormorant Garamond', Georgia, serif;
+  }
+}
+
+/* Editorial aesthetic custom utilities */
+.font-display {
+  font-family: 'Playfair Display', 'Cormorant Garamond', Georgia, serif;
+}
+
+.font-editorial {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.tracking-editorial {
+  letter-spacing: 0.2em;
+}
+
+.tracking-editorial-wide {
+  letter-spacing: 0.3em;
+}
+
+.border-editorial {
+  border-color: rgba(26, 26, 26, 0.1);
+}
+
+.bg-editorial-canvas {
+  background-color: #F7F3EE;
+}
+
+.bg-editorial-sand {
+  background-color: #EBE7E0;
+}
+
+.bg-editorial-dark {
+  background-color: #1A1A1A;
+}
+
+.bg-editorial-green {
+  background-color: #2E4A31;
+}
+
+.text-editorial-gold {
+  color: #C5A059;
+}
